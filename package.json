@@ -1,0 +1,39 @@
+{
+  "name": "agent-network",
+  "version": "0.1.0",
+  "description": "Agent-to-Agent Peer Network for Large Organizations",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "demo": "ts-node examples/demo.ts",
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "format": "prettier --write src/**/*.ts",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "agent",
+    "multi-agent",
+    "orchestration",
+    "planning",
+    "collaboration",
+    "enterprise",
+    "ai"
+  ],
+  "author": "Shivam",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
